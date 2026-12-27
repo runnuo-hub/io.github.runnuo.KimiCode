@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.KimiCode"
+id = "io.github.runnuo.KimiCode"
 name = "Kimi Code"
 summary = "Moonshot Kimi Code plan with balance quota"
-developer = "com.hihusky"
+developer = "io.github.runnuo"
