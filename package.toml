@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.KimiCode"
+runtime_id = "kimi-code"
+kind = "provider"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "2acaa9a4368ab89689241fa465fb75aa40fbde38616330c1f21ae2ca2f802034"
+
+[files]
+"provider.toml" = "ce4e86103d7f58d96c85253db92c2766ee1334221882fc125c3e501d7b84940a"
+"plugin.wasm" = "7e78590e26c656c8e4843a95dd849083b4ee69d03f2041d1925354a7bff12bc9"
